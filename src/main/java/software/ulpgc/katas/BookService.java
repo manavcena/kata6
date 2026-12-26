@@ -11,6 +11,6 @@ public class BookService {
 
     public String getSummary() {
         List<Book> books = repository.findAll();
-        return "Total libros: " + books.size() + " -> " + books;
+        return "Total books: " + books.size() + " -> " + books;
     }
 }
