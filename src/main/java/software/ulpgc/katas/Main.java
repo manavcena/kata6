@@ -6,6 +6,6 @@ public class Main {
         BookRepository memoryRepo = new InMemoryBookRepository();
 
         System.out.println("SQLite:  " + new BookService(sqliteRepo).getSummary());
-        System.out.println("Memoria: " + new BookService(memoryRepo).getSummary());
+        System.out.println("Memory: " + new BookService(memoryRepo).getSummary());
     }
 }

@@ -13,7 +13,7 @@ public class SqliteBookRepository implements BookRepository {
 
     @Override
     public List<Book> findAll() {
-        String sql = "SELECT id, title, author FROM books";
+        String sql = "SELECT id, title, author FROM books ORDER BY title DESC";
         List<Book> books = new ArrayList<>();
 
         try (Connection conn = DriverManager.getConnection(jdbcUrl);
@@ -29,7 +29,7 @@ public class SqliteBookRepository implements BookRepository {
             }
             return books;
         } catch (SQLException e) {
-            throw new RuntimeException("Error leyendo libros desde SQLite (" + jdbcUrl + ")", e);
+            throw new RuntimeException("Error (" + jdbcUrl + ")", e);
         }
     }
 }
