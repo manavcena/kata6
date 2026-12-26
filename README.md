@@ -2,7 +2,7 @@
 
 Práctica individual de Ingeniería de Software 2 (ULPGC). La idea es leer datos desde una base de datos SQLite manteniendo el dominio y el caso de uso desacoplados mediante una interfaz de repositorio, de forma que se pueda cambiar entre SQLite y un origen en memoria sin tocar la lógica.
 
-Vídeo explicativo (máx. 7 min): [Ver vídeo]()
+Vídeo explicativo (máx. 7 min): [Ver vídeo](https://youtu.be/qRlOYI391qs)
 
 ## Requisitos
 
